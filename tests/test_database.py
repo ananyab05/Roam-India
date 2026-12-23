@@ -1,4 +1,4 @@
-import sqlite3, unittest, tempfile, os
+﻿import sqlite3, unittest, tempfile, os
 from pathlib import Path
 from unittest.mock import Mock, patch
 from mysql.connector import Error
@@ -190,6 +190,7 @@ class CatalogueTests(unittest.TestCase):
         with (
             tempfile.TemporaryDirectory() as d,
             patch.object(database, "CONFIG_PATH", Path(d) / "none.toml"),
+            patch.object(database.st, "secrets", {}),
         ):
             with patch.dict(
                 os.environ,
@@ -200,3 +201,4 @@ class CatalogueTests(unittest.TestCase):
                 self.assertEqual(settings["host"], "host.example")
                 self.assertTrue(settings["ssl_verify_cert"])
                 self.assertTrue(settings["ssl_verify_identity"])
+

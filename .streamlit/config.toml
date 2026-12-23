@@ -5,3 +5,12 @@ backgroundColor = "#F8F0E3"
 secondaryBackgroundColor = "#EEE0CE"
 textColor = "#392B24"
 font = "sans serif"
+
+[server]
+enableStaticServing = true
+
+[[theme.fontFaces]]
+family = "Cormorant Garamond"
+url = "app/static/CormorantGaramond.ttf"
+weight = "300 700"
+style = "normal"

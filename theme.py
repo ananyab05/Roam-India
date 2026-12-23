@@ -1,7 +1,6 @@
 """Editable colour palette and typography for the vintage travel-magazine UI."""
 
 from pathlib import Path
-from base64 import b64encode
 import streamlit as st
 
 ASSETS = Path(__file__).resolve().parent / "assets"
@@ -13,20 +12,9 @@ BORDER = "#D8C4AE"
 
 
 def apply_theme():
-    font = ASSETS / "CormorantGaramond.ttf"
-    if font.exists():
-        encoded = b64encode(font.read_bytes()).decode("ascii")
-        fontface = (
-            "@font-face{font-family:'Cormorant Garamond';src:url(data:font/ttf;base64,"
-            + encoded
-            + ") format('truetype');font-weight:300 700;font-style:normal;}"
-        )
-    else:
-        fontface = ""
     st.markdown(
         f"""
 <style>
-{fontface}
 :root{{--paper:{PAPER};--ink:{INK};--accent:{TERRACOTTA};--muted:{MUTED};--border:{BORDER}}}
 .stApp{{background:var(--paper)}}
 .block-container{{max-width:1210px;padding:2.8rem 2.8rem 3rem}}

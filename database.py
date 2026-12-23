@@ -47,10 +47,10 @@ def connection_settings():
 
 
 @contextmanager
-def connect():
+def connect(config=None):
     connection = None
     try:
-        connection = mysql.connector.connect(**connection_settings())
+        connection = mysql.connector.connect(**(config if config is not None else connection_settings()))
         yield connection
     except (Error, OSError, ValueError) as exc:
         code = getattr(exc, "errno", None)
@@ -68,14 +68,33 @@ def connect():
             connection.close()
 
 
-def query(sql, params=()):
-    with connect() as connection:
+def _fetch_rows(sql, params, config):
+    with connect(config) as connection:
         cursor = connection.cursor(dictionary=True)
         try:
             cursor.execute(sql, tuple(params))
             return cursor.fetchall()
         finally:
             cursor.close()
+
+
+@st.cache_data(ttl=900, max_entries=128, show_spinner=False)
+def _cached_rows(sql, params, config):
+    """Cache only public catalogue query results; never share live connections."""
+    return _fetch_rows(sql, params, config)
+
+
+def query(sql, params=()):
+    try:
+        config = connection_settings()
+    except (OSError, ValueError) as exc:
+        raise DatabaseError("Couldn't read the MySQL travel catalogue. Check the database setup and connection settings.") from exc
+    params = tuple(params)
+    # Remote database round trips are expensive. Keep a short-lived result cache
+    # for the published read-only catalogue; local setup checks remain uncached.
+    if config["host"] not in {"127.0.0.1", "localhost", "::1"} and sql.lstrip().upper().startswith("SELECT"):
+        return _cached_rows(sql, params, config)
+    return _fetch_rows(sql, params, config)
 
 
 def list_states():

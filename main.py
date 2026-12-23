@@ -101,7 +101,7 @@ with st.container(border=True):
     )
     try:
         options = (
-            [label(row) for row in list_curated_destinations(selected_states)]
+            [label(row) for row in list_curated_destinations() if row["state"] in selected_states]
             if selected_states
             else []
         )
