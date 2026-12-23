@@ -1,0 +1,2 @@
+# Optional dependency for the archived educational graph builder.
+networkx==3.7

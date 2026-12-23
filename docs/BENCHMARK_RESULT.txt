@@ -1,0 +1,15 @@
+One way
+  Original order cost: 13,000
+  Optimized path: Start -> B -> A -> C
+  A* / UCS / brute-force cost: 8,000
+  Reduction from original order: 38.5%
+  States expanded (includes goal): A* 4, UCS 7
+
+Round trip
+  Original order cost: 20,000
+  Optimized path: Start -> B -> A -> C -> Start
+  A* / UCS / brute-force cost: 15,000
+  Reduction from original order: 25.0%
+  States expanded (includes goal): A* 10, UCS 11
+
+Illustrative synthetic weights; not current fares or a guarantee for arbitrary trips.

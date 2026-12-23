@@ -1,0 +1,10 @@
+from,to,transport,cost,time,distance
+Dehradun,Mussoorie,Bus,100,1.5,35
+Dehradun,Rishikesh,Bus,100,1.5,45
+Dehradun,Haridwar,Bus,120,1.5,55
+Rishikesh,Haridwar,Bus,60,0.75,25
+Haridwar,Haldwani,Bus,400,6,200
+Haldwani,Nainital,Bus,80,1,35
+Mussoorie,Rishikesh,Taxi,800,3,75
+Nainital,Almora,Bus,150,2,65
+Haldwani,Almora,Bus,180,3,90

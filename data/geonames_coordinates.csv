@@ -1,0 +1,80 @@
+state,destination,geonames_id,geonames_name,latitude,longitude,population
+Uttarakhand,Dehradun,1273313,Dehradun,30.32443,78.03392,522081
+Uttarakhand,Mussoorie,1262374,Mussoorie,30.45498,78.07068,25753
+Uttarakhand,Rishikesh,1258128,Rishīkesh,30.10778,78.29255,66390
+Uttarakhand,Haridwar,1270351,Haridwar,29.94791,78.16025,186079
+Uttarakhand,Haldwani,1270498,Haldwani,29.22254,79.5286,139497
+Uttarakhand,Nainital,1262117,Naini Tāl,29.39743,79.44686,42309
+Uttarakhand,Almora,1278974,Almora,29.59713,79.65911,32442
+Andhra Pradesh,Visakhapatnam,1253102,Visakhapatnam,17.68009,83.20161,1063178
+Andhra Pradesh,Tirupati,1254360,Tirupati,13.63551,79.41989,295323
+Arunachal Pradesh,Tawang,1254832,Tawang Town,27.57417,91.795,11202
+Arunachal Pradesh,Itanagar,1269655,Itanagar,27.08694,93.60987,59490
+Assam,Guwahati,1271476,Guwahati,26.1844,91.7458,962334
+Assam,Kaziranga,1267353,Kāziranga,26.58925,93.40847,0
+Bihar,Patna,1260086,Patna,25.59408,85.13563,1684297
+Bihar,Bodh Gaya,1275389,Bodh Gaya,24.69808,84.9869,38439
+Chhattisgarh,Raipur,1258980,Raipur,21.23333,81.63333,1027264
+Chhattisgarh,Jagdalpur,1269578,Jagdalpur,19.08136,82.02131,125463
+Goa,Panaji,1260607,Panjim,15.49574,73.82624,70991
+Goa,Margao,1264588,Madgaon,15.27501,73.95786,87650
+Gujarat,Ahmedabad,1279233,Ahmedabad,23.02579,72.58727,6357693
+Gujarat,Vadodara,1253573,Vadodara,22.29941,73.20812,1822221
+Haryana,Kurukshetra,8986322,Kurukshetra,29.9657,76.837,0
+Haryana,Gurugram,1270642,Gurugram,28.4601,77.02635,886519
+Himachal Pradesh,Shimla,1256237,Shimla,31.10442,77.16662,173503
+Himachal Pradesh,Manali,1263967,Manāli,32.2574,77.17481,8096
+Jharkhand,Ranchi,1258526,Ranchi,23.34316,85.3094,1120374
+Jharkhand,Deoghar,1273241,Deoghar,24.48983,86.69902,203123
+Karnataka,Bengaluru,1277333,Bengaluru,12.97194,77.59369,8495492
+Karnataka,Mysuru,1262321,Mysuru,12.29791,76.63925,920550
+Karnataka,Hampi,1270448,Hampi,15.3352,76.4603,10000
+Kerala,Kochi,1273874,Kochi,9.93988,76.26022,633553
+Kerala,Munnar,1262463,Munnar,10.08818,77.06239,68000
+Kerala,Alappuzha,1278985,Alappuzha,9.49004,76.3264,240991
+Madhya Pradesh,Bhopal,1275841,Bhopal,23.25469,77.40289,1798218
+Madhya Pradesh,Khajuraho,1267154,Khajuraho Group of Monuments,24.84809,79.93351,25662
+Madhya Pradesh,Gwalior,1270583,Gwalior,26.22983,78.17337,1054420
+Maharashtra,Mumbai,1275339,Mumbai,19.07283,72.88261,12691836
+Maharashtra,Pune,1259229,Pune,18.51957,73.85535,3124458
+Maharashtra,Nashik,1261731,Nashik,19.99727,73.79096,1486053
+Manipur,Imphal,1269771,Imphal,24.80805,93.9442,277196
+Meghalaya,Shillong,1256523,Shillong,25.56892,91.88313,143229
+Meghalaya,Sohra,1274406,Cherrapunjee,25.30089,91.69619,11722
+Mizoram,Aizawl,1279186,Aizawl,23.72894,92.71791,293416
+Nagaland,Kohima,1266366,Kohima,25.67467,94.11099,99039
+Nagaland,Dimapur,1272552,Dimāpur,25.91174,93.7217,135860
+Odisha,Bhubaneswar,1275817,Bhubaneswar,20.27241,85.83385,885363
+Odisha,Puri,1259184,Puri,19.79825,85.82494,200564
+Odisha,Konark,1266220,Konārka,19.89021,86.09761,16834
+Punjab,Amritsar,1278710,Amritsar,31.62234,74.87534,1159227
+Punjab,Ludhiana,1264728,Ludhiana,30.91204,75.85379,1618879
+Rajasthan,Jaipur,1269515,Jaipur,26.91962,75.78781,3046163
+Rajasthan,Udaipur,1253986,Udaipur,24.58584,73.71346,451100
+Rajasthan,Jodhpur,1268865,Jodhpur,26.26841,73.00594,1056191
+Rajasthan,Jaisalmer,1269507,Jaisalmer,26.91763,70.90387,67604
+Sikkim,Gangtok,1271631,Gangtok,27.32574,88.61216,100286
+Sikkim,Pelling,7114402,Pelling,27.30158,88.23266,0
+Tamil Nadu,Chennai,1264527,Chennai,13.08784,80.27847,4681087
+Tamil Nadu,Madurai,1264521,Madurai,9.919,78.11953,1465625
+Tamil Nadu,Ooty,1253993,Ooty,11.4134,76.69521,233426
+Telangana,Hyderabad,1269843,Hyderabad,17.38405,78.45636,6993262
+Telangana,Warangal,1252948,Warangal,18,79.58333,704570
+Tripura,Agartala,1279290,Agartala,23.83605,91.27939,400004
+Uttar Pradesh,Agra,1279259,Agra,27.18333,78.01667,1430055
+Uttar Pradesh,Varanasi,1253405,Varanasi,25.31668,83.01041,1164404
+Uttar Pradesh,Lucknow,1264733,Lucknow,26.83928,80.92313,2472011
+West Bengal,Kolkata,1275004,Kolkata,22.56263,88.36304,4631392
+West Bengal,Darjeeling,1273467,Dārjiling,27.03333,88.26667,123797
+Andaman and Nicobar Islands,Sri Vijaya Puram,1259385,Port Blair,11.66613,92.74635,112050
+Chandigarh,Chandigarh,1274746,Chandigarh,30.73629,76.7884,970602
+Dadra and Nagar Haveli and Daman and Diu,Daman,1273618,Daman,20.41431,72.83236,44282
+Dadra and Nagar Haveli and Daman and Diu,Diu,1272502,Diu,20.71405,70.98224,23991
+Dadra and Nagar Haveli and Daman and Diu,Silvassa,1256259,Silvassa,20.27386,72.99673,98265
+Delhi,New Delhi,1261481,New Delhi,28.62137,77.2148,317797
+Jammu and Kashmir,Srinagar,1255634,Srinagar,34.08565,74.80555,1206419
+Jammu and Kashmir,Jammu,1269321,Jammu,32.73528,74.86167,576198
+Ladakh,Leh,1264976,Leh,34.16504,77.58402,37475
+Ladakh,Kargil,1267776,Kargil,34.55765,76.12622,16338
+Lakshadweep,Kavaratti,1267390,Kavaratti,10.56688,72.64203,11210
+Puducherry,Puducherry,1259425,Puducherry,11.93381,79.82979,657209
